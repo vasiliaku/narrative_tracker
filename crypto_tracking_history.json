@@ -1,120 +1,5 @@
 [
   {
-    "timestamp": "2026-10-31T13:59:22.240840",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "SI": 6,
-      "SP": 6,
-      "HYPE": 6,
-      "LSK": 6,
-      "PENGU": 6,
-      "LIT": 6,
-      "PYTH": 6,
-      "PEARL": 6,
-      "AERO": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "SI": 3,
-        "SP": 3,
-        "BTC": 3,
-        "HYPE": 3,
-        "LSK": 3,
-        "PENGU": 3,
-        "LIT": 3,
-        "BNB": 3,
-        "SOL": 3,
-        "PYTH": 3,
-        "PEARL": 3,
-        "ETH": 3,
-        "AERO": 3,
-        "XRP": 3,
-        "DOGE": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "SI": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Super Inu ($SI) is trending on CoinGecko"
-        ]
-      },
-      "SP": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Super Pepe ($SP) is trending on CoinGecko"
-        ]
-      },
-      "HYPE": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Hyperliquid ($HYPE) is trending on CoinGecko"
-        ]
-      },
-      "LSK": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Lisk ($LSK) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "BETA",
-          "ALPHA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-10-31T18:10:20.389901",
     "tickers": {
       "ALPHA": 3,
@@ -11531,6 +11416,135 @@
         "tickers": [
           "BETA",
           "ALPHA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T08:01:48.710147",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "EVAA": 6,
+      "XTEN": 6,
+      "PENGU": 6,
+      "WLFI": 6,
+      "HYPE": 6,
+      "BTW": 6,
+      "PONS": 6,
+      "PEARL": 6,
+      "AKE": 6,
+      "SUI": 6,
+      "EUL": 6,
+      "DRV": 6,
+      "ZEC": 4
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "EVAA": 3,
+        "XTEN": 3,
+        "PENGU": 3,
+        "WLFI": 3,
+        "HYPE": 3,
+        "ETH": 3,
+        "BTC": 3,
+        "BTW": 3,
+        "PONS": 3,
+        "PEARL": 3,
+        "AKE": 3,
+        "SUI": 3,
+        "EUL": 3,
+        "DRV": 3,
+        "INJ": 3,
+        "ZEC": 2
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "EVAA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "EVAA Protocol ($EVAA) is trending on CoinGecko"
+        ]
+      },
+      "XTEN": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Extended ($XTEN) is trending on CoinGecko"
+        ]
+      },
+      "PENGU": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Pudgy Penguins ($PENGU) is trending on CoinGecko"
+        ]
+      },
+      "WLFI": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "World Liberty Financial ($WLFI) is trending on CoinGecko"
+        ]
+      },
+      "HYPE": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Hyperliquid ($HYPE) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
         ]
       },
       {

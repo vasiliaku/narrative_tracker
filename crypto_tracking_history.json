@@ -1,133 +1,5 @@
 [
   {
-    "timestamp": "2026-10-31T22:54:38.854374",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "SP": 6,
-      "SI": 6,
-      "CC": 6,
-      "PEARL": 6,
-      "LIT": 6,
-      "PENGU": 6,
-      "RHEA": 6,
-      "HYPE": 6,
-      "QNT": 6,
-      "KNTQ": 6,
-      "TAO": 6,
-      "PUMP": 6,
-      "SUI": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "SP": 3,
-        "SI": 3,
-        "CC": 3,
-        "PEARL": 3,
-        "LIT": 3,
-        "SOL": 3,
-        "PENGU": 3,
-        "RHEA": 3,
-        "BTC": 3,
-        "HYPE": 3,
-        "QNT": 3,
-        "KNTQ": 3,
-        "TAO": 3,
-        "PUMP": 3,
-        "SUI": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "SP": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Super Pepe ($SP) is trending on CoinGecko"
-        ]
-      },
-      "SI": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Super Inu ($SI) is trending on CoinGecko"
-        ]
-      },
-      "CC": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Canton ($CC) is trending on CoinGecko"
-        ]
-      },
-      "PEARL": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pearl ($PEARL) is trending on CoinGecko"
-        ]
-      },
-      "LIT": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Lighter ($LIT) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "BETA",
-          "ALPHA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-01T02:59:39.140843",
     "tickers": {
       "ALPHA": 3,
@@ -11536,6 +11408,104 @@
         ],
         "sample_posts": [
           "World Liberty Financial ($WLFI) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T09:33:54.192103",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "QTC": 6,
+      "QRL": 6,
+      "EVAA": 6,
+      "STRK": 6,
+      "APE": 6,
+      "ZEC": 6,
+      "TAO": 6,
+      "PENGU": 6,
+      "PEARL": 6,
+      "RITUAL": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "QTC": 3,
+        "BTC": 3,
+        "QRL": 3,
+        "ALGO": 3,
+        "SOL": 3,
+        "ETH": 3,
+        "EVAA": 3,
+        "STRK": 3,
+        "APE": 3,
+        "NEAR": 3,
+        "ZEC": 3,
+        "TAO": 3,
+        "PENGU": 3,
+        "PEARL": 3,
+        "RITUAL": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "QTC": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Quantus ($QTC) is trending on CoinGecko"
+        ]
+      },
+      "QRL": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Quantum Resistant Ledger ($QRL) is trending on CoinGecko"
         ]
       }
     },

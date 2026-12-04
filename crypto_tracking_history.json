@@ -1,132 +1,5 @@
 [
   {
-    "timestamp": "2026-11-01T02:59:39.140843",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "SP": 6,
-      "ANSEM": 6,
-      "LIT": 6,
-      "KNTQ": 6,
-      "HYPE": 6,
-      "PEARL": 6,
-      "PONS": 6,
-      "PENGU": 6,
-      "RHEA": 6,
-      "CC": 6,
-      "PEPE": 6,
-      "PUMP": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "SP": 3,
-        "ANSEM": 3,
-        "LIT": 3,
-        "KNTQ": 3,
-        "HYPE": 3,
-        "PEARL": 3,
-        "PONS": 3,
-        "PENGU": 3,
-        "RHEA": 3,
-        "NEAR": 3,
-        "BTC": 3,
-        "SOL": 3,
-        "CC": 3,
-        "PEPE": 3,
-        "PUMP": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "SP": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Super Pepe ($SP) is trending on CoinGecko"
-        ]
-      },
-      "ANSEM": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "The Black Bull ($ANSEM) is trending on CoinGecko"
-        ]
-      },
-      "LIT": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Lighter ($LIT) is trending on CoinGecko"
-        ]
-      },
-      "KNTQ": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Kinetiq ($KNTQ) is trending on CoinGecko"
-        ]
-      },
-      "HYPE": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Hyperliquid ($HYPE) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-01T10:52:41.489415",
     "tickers": {
       "ALPHA": 3,
@@ -11523,6 +11396,115 @@
         "message": "\u26a1 1 tokens with strong narrative signals!",
         "tickers": [
           "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T07:01:24.835930",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "ZEC": 10,
+      "EVAA": 6,
+      "STABLE": 6,
+      "STRK": 6,
+      "QTC": 6,
+      "WLFI": 6,
+      "PENGU": 6,
+      "LIT": 6,
+      "RITUAL": 6,
+      "MEME": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "BTC": 3,
+        "ZEC": 5,
+        "ALGO": 3,
+        "EVAA": 3,
+        "STABLE": 3,
+        "STRK": 3,
+        "QTC": 3,
+        "NEAR": 3,
+        "WLFI": 3,
+        "PENGU": 3,
+        "SOL": 3,
+        "LIT": 3,
+        "RITUAL": 3,
+        "MEME": 3,
+        "HBAR": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "ZEC": {
+        "keyword_count": 4,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Zcash ($ZEC) is trending on CoinGecko",
+          "Zcash ($ZEC) up 24.44% in 24h"
+        ]
+      },
+      "EVAA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "EVAA Protocol ($EVAA) is trending on CoinGecko"
+        ]
+      },
+      "STABLE": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "\u200b\u200bStable ($STABLE) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 2 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA",
+          "ZEC"
         ]
       }
     ]

@@ -1,113 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T03:44:30.340082",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "DACITYCOIN": 6,
-      "LIT": 6,
-      "PENGU": 6,
-      "XMR": 6,
-      "PONS": 6,
-      "AKE": 6,
-      "QTC": 6,
-      "PEARL": 6,
-      "HYPE": 6,
-      "PEPE": 6,
-      "PUMP": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "DACITYCOIN": 3,
-        "NEAR": 3,
-        "BTC": 3,
-        "LIT": 3,
-        "PENGU": 3,
-        "XMR": 3,
-        "PONS": 3,
-        "AKE": 3,
-        "QTC": 3,
-        "PEARL": 3,
-        "UNI": 3,
-        "HYPE": 3,
-        "XRP": 3,
-        "PEPE": 3,
-        "PUMP": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "DACITYCOIN": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "AudaCity ($DACITYCOIN) is trending on CoinGecko"
-        ]
-      },
-      "LIT": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Lighter ($LIT) is trending on CoinGecko"
-        ]
-      },
-      "PENGU": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pudgy Penguins ($PENGU) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-04T11:42:18.179090",
     "tickers": {
       "ALPHA": 3,
@@ -11380,6 +11272,114 @@
         "tickers": [
           "ALPHA",
           "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T12:33:04.324530",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "ZETA": 6,
+      "TRUMP": 6,
+      "AAVE": 6,
+      "PENGU": 6,
+      "SUI": 6,
+      "KAS": 6,
+      "QTC": 6,
+      "VVV": 6,
+      "ZEC": 6,
+      "ICP": 6,
+      "STRK": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "ZETA": 3,
+        "BTC": 3,
+        "TRUMP": 3,
+        "SOL": 3,
+        "AAVE": 3,
+        "PENGU": 3,
+        "ETH": 3,
+        "SUI": 3,
+        "KAS": 3,
+        "QTC": 3,
+        "VVV": 3,
+        "ZEC": 3,
+        "ICP": 3,
+        "STRK": 3,
+        "NEAR": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "ZETA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "ZetaChain ($ZETA) is trending on CoinGecko"
+        ]
+      },
+      "TRUMP": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Official Trump ($TRUMP) is trending on CoinGecko"
+        ]
+      },
+      "AAVE": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Aave ($AAVE) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "BETA",
+          "ALPHA"
         ]
       },
       {

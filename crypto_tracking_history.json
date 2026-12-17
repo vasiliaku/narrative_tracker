@@ -1,132 +1,5 @@
 [
   {
-    "timestamp": "2026-11-08T16:26:38.240121",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "WASTED": 6,
-      "DACITY": 6,
-      "KNTQ": 6,
-      "HYPE": 6,
-      "PEARL": 6,
-      "PUMP": 6,
-      "PENGU": 6,
-      "AERO": 6,
-      "DRV": 6,
-      "ZEC": 6,
-      "PONS": 6,
-      "UAI": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "WASTED": 3,
-        "DACITY": 3,
-        "KNTQ": 3,
-        "HYPE": 3,
-        "PEARL": 3,
-        "BTC": 3,
-        "PUMP": 3,
-        "PENGU": 3,
-        "AERO": 3,
-        "DRV": 3,
-        "ZEC": 3,
-        "ETH": 3,
-        "PONS": 3,
-        "NEAR": 3,
-        "UAI": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "WASTED": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "WASTED ($WASTED) is trending on CoinGecko"
-        ]
-      },
-      "DACITY": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Dacity Coin ($DACITY) is trending on CoinGecko"
-        ]
-      },
-      "KNTQ": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Kinetiq ($KNTQ) is trending on CoinGecko"
-        ]
-      },
-      "HYPE": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Hyperliquid ($HYPE) is trending on CoinGecko"
-        ]
-      },
-      "PEARL": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pearl ($PEARL) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "BETA",
-          "ALPHA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-08T21:27:06.379763",
     "tickers": {
       "ALPHA": 3,
@@ -11367,6 +11240,107 @@
         "tickers": [
           "ALPHA",
           "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-17T20:06:35.171499",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "USDE": 6,
+      "TAO": 6,
+      "NATIX": 6,
+      "ZEC": 6,
+      "ENA": 6,
+      "BCH": 6,
+      "MON": 6,
+      "ETC": 6,
+      "LIT": 6,
+      "VVV": 6,
+      "HYPE": 6,
+      "STRK": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "USDE": 3,
+        "BTC": 3,
+        "ETH": 5,
+        "TAO": 3,
+        "SOL": 3,
+        "NATIX": 3,
+        "ZEC": 3,
+        "ENA": 3,
+        "BCH": 3,
+        "MON": 3,
+        "ETC": 3,
+        "LIT": 3,
+        "VVV": 3,
+        "HYPE": 3,
+        "STRK": 3,
+        "LINK": 2
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "USDE": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Ethena USDe ($USDE) is trending on CoinGecko"
+        ]
+      },
+      "TAO": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Bittensor ($TAO) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "BETA",
+          "ALPHA"
         ]
       },
       {

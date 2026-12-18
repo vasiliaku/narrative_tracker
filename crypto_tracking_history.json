@@ -1,110 +1,5 @@
 [
   {
-    "timestamp": "2026-11-09T20:15:32.820439",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "DACITY": 6,
-      "KNTQ": 6,
-      "PEARL": 6,
-      "ONDO": 6,
-      "HYPE": 6,
-      "ENA": 6,
-      "QTC": 6,
-      "ZEC": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "DACITY": 3,
-        "AVAX": 3,
-        "KNTQ": 3,
-        "PEARL": 3,
-        "ARB": 3,
-        "ONDO": 3,
-        "NEAR": 3,
-        "DOT": 3,
-        "HYPE": 3,
-        "LINK": 3,
-        "ENA": 3,
-        "SOL": 3,
-        "ETH": 3,
-        "QTC": 3,
-        "ZEC": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "DACITY": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Dacity Coin ($DACITY) is trending on CoinGecko"
-        ]
-      },
-      "KNTQ": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Kinetiq ($KNTQ) is trending on CoinGecko"
-        ]
-      },
-      "PEARL": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pearl ($PEARL) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-10T03:53:03.302181",
     "tickers": {
       "ALPHA": 3,
@@ -11323,6 +11218,123 @@
         ],
         "sample_posts": [
           "Zcash ($ZEC) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-18T20:13:27.089143",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "NATIX": 6,
+      "GALA": 6,
+      "VVV": 6,
+      "XTEN": 6,
+      "PUMP": 6,
+      "HYPE": 6,
+      "AAVE": 6,
+      "AERO": 6,
+      "ANTS": 6,
+      "PEPE": 6,
+      "MON": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "NATIX": 3,
+        "GALA": 3,
+        "BTC": 3,
+        "VVV": 3,
+        "XTEN": 3,
+        "PUMP": 3,
+        "ALGO": 3,
+        "HYPE": 3,
+        "AAVE": 3,
+        "NEAR": 3,
+        "AERO": 3,
+        "ANTS": 3,
+        "ETH": 3,
+        "PEPE": 3,
+        "MON": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "NATIX": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "NATIX Network ($NATIX) is trending on CoinGecko"
+        ]
+      },
+      "GALA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "GALA ($GALA) is trending on CoinGecko"
+        ]
+      },
+      "VVV": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Venice Token ($VVV) is trending on CoinGecko"
+        ]
+      },
+      "XTEN": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Extended ($XTEN) is trending on CoinGecko"
         ]
       }
     },

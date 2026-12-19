@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-11-10T03:53:03.302181",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "DACITY": 6,
-      "PENGU": 6,
-      "HYPE": 6,
-      "INIT": 6,
-      "KNTQ": 6,
-      "AERO": 6,
-      "CC": 6,
-      "CARDS": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "DACITY": 3,
-        "AVAX": 3,
-        "BTC": 3,
-        "PENGU": 3,
-        "SOL": 3,
-        "HYPE": 3,
-        "INIT": 3,
-        "XRP": 3,
-        "KNTQ": 3,
-        "ETH": 3,
-        "AERO": 3,
-        "ALGO": 3,
-        "INJ": 3,
-        "CC": 3,
-        "CARDS": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "DACITY": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Dacity Coin ($DACITY) is trending on CoinGecko"
-        ]
-      },
-      "PENGU": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pudgy Penguins ($PENGU) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "BETA",
-          "ALPHA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-10T11:55:55.263191",
     "tickers": {
       "ALPHA": 3,
@@ -11335,6 +11239,131 @@
         ],
         "sample_posts": [
           "Extended ($XTEN) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-19T00:57:40.072271",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "XTEN": 6,
+      "GALA": 6,
+      "STRK": 6,
+      "LIT": 6,
+      "MON": 6,
+      "VVV": 6,
+      "ENA": 6,
+      "O": 6,
+      "CRV": 6,
+      "ANTS": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "XTEN": 3,
+        "GALA": 3,
+        "STRK": 3,
+        "LIT": 3,
+        "MON": 3,
+        "ETH": 3,
+        "BTC": 3,
+        "SOL": 3,
+        "VVV": 3,
+        "LINK": 3,
+        "ENA": 3,
+        "O": 3,
+        "OP": 3,
+        "CRV": 3,
+        "ANTS": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "XTEN": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Extended ($XTEN) is trending on CoinGecko"
+        ]
+      },
+      "GALA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "GALA ($GALA) is trending on CoinGecko"
+        ]
+      },
+      "STRK": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Starknet ($STRK) is trending on CoinGecko"
+        ]
+      },
+      "LIT": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Lighter ($LIT) is trending on CoinGecko"
+        ]
+      },
+      "MON": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Monad ($MON) is trending on CoinGecko"
         ]
       }
     },

@@ -1,102 +1,5 @@
 [
   {
-    "timestamp": "2026-11-10T11:55:55.263191",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "SI": 6,
-      "AERO": 6,
-      "ONE": 6,
-      "DACITY": 6,
-      "SUI": 6,
-      "KNTQ": 6,
-      "PENGU": 6,
-      "PIEVERSE": 6,
-      "STONK": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "SI": 3,
-        "BTC": 3,
-        "SOL": 3,
-        "AERO": 3,
-        "AVAX": 3,
-        "ONE": 3,
-        "XRP": 3,
-        "NEAR": 3,
-        "DACITY": 3,
-        "SUI": 3,
-        "KNTQ": 3,
-        "PENGU": 3,
-        "PIEVERSE": 3,
-        "BNB": 3,
-        "STONK": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "SI": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Super Inu ($SI) is trending on CoinGecko"
-        ]
-      },
-      "AERO": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Aero ($AERO) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "BETA",
-          "ALPHA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-10T19:00:39.040783",
     "tickers": {
       "ALPHA": 3,
@@ -11364,6 +11267,114 @@
         ],
         "sample_posts": [
           "Monad ($MON) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-19T07:10:06.846601",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "GALA": 6,
+      "PEPE": 6,
+      "INIT": 6,
+      "PUMP": 6,
+      "PONS": 6,
+      "HYPE": 6,
+      "MORPHO": 6,
+      "AKT": 6,
+      "LIT": 6,
+      "XMR": 6,
+      "EVAA": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "BTC": 3,
+        "GALA": 3,
+        "ALGO": 3,
+        "PEPE": 3,
+        "INIT": 3,
+        "SOL": 3,
+        "PUMP": 3,
+        "PONS": 3,
+        "HYPE": 3,
+        "MORPHO": 3,
+        "AKT": 3,
+        "LIT": 3,
+        "ETH": 3,
+        "XMR": 3,
+        "EVAA": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "GALA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "GALA ($GALA) is trending on CoinGecko"
+        ]
+      },
+      "PEPE": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Pepe ($PEPE) is trending on CoinGecko"
+        ]
+      },
+      "INIT": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Initia ($INIT) is trending on CoinGecko"
         ]
       }
     },

@@ -1,123 +1,5 @@
 [
   {
-    "timestamp": "2026-11-12T14:10:24.518438",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "SEPPUKU": 6,
-      "ROCCO": 6,
-      "ZIG": 6,
-      "ZEC": 6,
-      "PENGU": 6,
-      "LIT": 6,
-      "AAVE": 6,
-      "TAO": 6,
-      "BP": 6,
-      "MON": 6,
-      "SUI": 6,
-      "QTC": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "SEPPUKU": 3,
-        "ROCCO": 3,
-        "BTC": 3,
-        "ZIG": 3,
-        "ZEC": 3,
-        "PENGU": 3,
-        "LIT": 3,
-        "NEAR": 3,
-        "AAVE": 3,
-        "TAO": 3,
-        "BP": 3,
-        "MON": 3,
-        "ETH": 3,
-        "SUI": 3,
-        "QTC": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "SEPPUKU": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Seppuku ($SEPPUKU) is trending on CoinGecko"
-        ]
-      },
-      "ROCCO": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Rocco ($ROCCO) is trending on CoinGecko"
-        ]
-      },
-      "ZIG": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "ZIG Finance ($ZIG) is trending on CoinGecko"
-        ]
-      },
-      "ZEC": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Zcash ($ZEC) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-12T21:57:51.752841",
     "tickers": {
       "ALPHA": 3,
@@ -11353,6 +11235,123 @@
         ],
         "sample_posts": [
           "River ($RIVER) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-20T18:02:56.636141",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "VVV": 6,
+      "STRK": 6,
+      "BTW": 6,
+      "ONDO": 6,
+      "PONS": 6,
+      "NATIX": 6,
+      "SUI": 6,
+      "EIGEN": 6,
+      "ENA": 6,
+      "PUMP": 6,
+      "XEC": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "VVV": 3,
+        "STRK": 3,
+        "BTW": 3,
+        "BTC": 3,
+        "ONDO": 3,
+        "PONS": 3,
+        "DOGE": 3,
+        "NATIX": 3,
+        "SUI": 3,
+        "EIGEN": 3,
+        "ENA": 3,
+        "VET": 3,
+        "LTC": 3,
+        "PUMP": 3,
+        "XEC": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "VVV": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Venice Token ($VVV) is trending on CoinGecko"
+        ]
+      },
+      "STRK": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Starknet ($STRK) is trending on CoinGecko"
+        ]
+      },
+      "BTW": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Bitway ($BTW) is trending on CoinGecko"
+        ]
+      },
+      "ONDO": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Ondo ($ONDO) is trending on CoinGecko"
         ]
       }
     },

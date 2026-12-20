@@ -1,115 +1,5 @@
 [
   {
-    "timestamp": "2026-11-12T04:44:54.239227",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "ZIG": 6,
-      "ZEC": 6,
-      "KNTQ": 6,
-      "VVV": 6,
-      "PEPE": 6,
-      "ONDO": 6,
-      "PEARL": 6,
-      "QTC": 6,
-      "BDX": 6,
-      "LIT": 6,
-      "SLC": 6,
-      "BEAM": 6,
-      "MOVE": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "ZIG": 3,
-        "BTC": 3,
-        "ZEC": 3,
-        "SOL": 3,
-        "KNTQ": 3,
-        "VVV": 3,
-        "PEPE": 3,
-        "ONDO": 3,
-        "PEARL": 3,
-        "QTC": 3,
-        "BDX": 3,
-        "LIT": 3,
-        "SLC": 3,
-        "BEAM": 3,
-        "MOVE": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "ZIG": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "ZIG Finance ($ZIG) is trending on CoinGecko"
-        ]
-      },
-      "ZEC": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Zcash ($ZEC) is trending on CoinGecko"
-        ]
-      },
-      "KNTQ": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Kinetiq ($KNTQ) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-12T14:10:24.518438",
     "tickers": {
       "ALPHA": 3,
@@ -11376,6 +11266,103 @@
         "tickers": [
           "BETA",
           "ALPHA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-20T13:55:09.616541",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "SKYAI": 6,
+      "RIVER": 6,
+      "ENA": 6,
+      "VVV": 6,
+      "BTW": 6,
+      "SPX": 6,
+      "INIT": 6,
+      "STRK": 6,
+      "SUI": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "SKYAI": 3,
+        "SOL": 3,
+        "ARB": 3,
+        "BTC": 3,
+        "RIVER": 3,
+        "ENA": 3,
+        "VVV": 3,
+        "BTW": 3,
+        "SPX": 3,
+        "INIT": 3,
+        "STRK": 3,
+        "UNI": 3,
+        "VET": 3,
+        "SUI": 3,
+        "INJ": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "SKYAI": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "SkyAI ($SKYAI) is trending on CoinGecko"
+        ]
+      },
+      "RIVER": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "River ($RIVER) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
         ]
       },
       {

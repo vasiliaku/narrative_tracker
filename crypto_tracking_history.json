@@ -1,113 +1,5 @@
 [
   {
-    "timestamp": "2026-11-13T02:19:38.181835",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "MIHAO": 6,
-      "PENGU": 6,
-      "JCT": 6,
-      "ONDO": 6,
-      "PEPE": 6,
-      "LIT": 6,
-      "PONS": 6,
-      "PI": 6,
-      "PYTH": 6,
-      "PLUME": 6,
-      "AXIS": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "MIHAO": 3,
-        "PENGU": 3,
-        "JCT": 3,
-        "UNI": 3,
-        "BTC": 3,
-        "XRP": 3,
-        "ONDO": 3,
-        "SOL": 3,
-        "PEPE": 3,
-        "LIT": 3,
-        "PONS": 3,
-        "PI": 3,
-        "PYTH": 3,
-        "PLUME": 3,
-        "AXIS": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "MIHAO": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "ni hao cat ($MIHAO) is trending on CoinGecko"
-        ]
-      },
-      "PENGU": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pudgy Penguins ($PENGU) is trending on CoinGecko"
-        ]
-      },
-      "JCT": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Janction ($JCT) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "BETA",
-          "ALPHA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-13T11:41:20.498940",
     "tickers": {
       "ALPHA": 3,
@@ -11358,6 +11250,105 @@
         "tickers": [
           "ALPHA",
           "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T02:58:41.631809",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "ONDO": 6,
+      "STRK": 6,
+      "PONS": 6,
+      "WLD": 6,
+      "VVV": 6,
+      "ENA": 6,
+      "INIT": 6,
+      "FET": 6,
+      "TAO": 6,
+      "GRASS": 6,
+      "ZEC": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "BTC": 3,
+        "ONDO": 3,
+        "XRP": 3,
+        "STRK": 3,
+        "NEAR": 3,
+        "PONS": 3,
+        "WLD": 3,
+        "VVV": 3,
+        "ENA": 3,
+        "INIT": 3,
+        "FET": 3,
+        "TAO": 3,
+        "XLM": 3,
+        "GRASS": 3,
+        "ZEC": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "ONDO": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Ondo ($ONDO) is trending on CoinGecko"
+        ]
+      },
+      "STRK": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Starknet ($STRK) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "BETA",
+          "ALPHA"
         ]
       },
       {

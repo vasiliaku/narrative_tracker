@@ -1,130 +1,5 @@
 [
   {
-    "timestamp": "2026-11-15T16:41:28.352731",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "MACCA": 6,
-      "MIHAO": 6,
-      "DACITYCOIN": 6,
-      "GATO": 6,
-      "IMD": 6,
-      "HYPE": 6,
-      "PENGU": 6,
-      "ZRO": 6,
-      "DRV": 6,
-      "PI": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "MACCA": 3,
-        "MIHAO": 3,
-        "DACITYCOIN": 3,
-        "GATO": 3,
-        "IMD": 3,
-        "BTC": 3,
-        "HYPE": 3,
-        "PENGU": 3,
-        "SOL": 3,
-        "NEAR": 3,
-        "BNB": 3,
-        "ZRO": 3,
-        "XRP": 3,
-        "DRV": 3,
-        "PI": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "MACCA": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Macca the Gator ($MACCA) is trending on CoinGecko"
-        ]
-      },
-      "MIHAO": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "ni hao cat ($MIHAO) is trending on CoinGecko"
-        ]
-      },
-      "DACITYCOIN": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "AudaCity ($DACITYCOIN) is trending on CoinGecko"
-        ]
-      },
-      "GATO": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Gato The Cat ($GATO) is trending on CoinGecko"
-        ]
-      },
-      "IMD": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Identity.md ($IMD) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-15T22:14:45.183377",
     "tickers": {
       "ALPHA": 3,
@@ -11436,6 +11311,116 @@
         "tickers": [
           "ALPHA",
           "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T20:58:15.268067",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "TRUMP": 6,
+      "ZEC": 6,
+      "BTW": 6,
+      "PUMP": 6,
+      "HYPE": 6,
+      "TAO": 6,
+      "ONDO": 6,
+      "VVV": 6,
+      "SURPLUS": 6,
+      "JUP": 6,
+      "SKY": 6,
+      "BP": 6,
+      "ZK": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "TRUMP": 3,
+        "ZEC": 3,
+        "BTC": 3,
+        "BTW": 3,
+        "SOL": 3,
+        "PUMP": 3,
+        "HYPE": 3,
+        "TAO": 3,
+        "ONDO": 3,
+        "VVV": 3,
+        "SURPLUS": 3,
+        "JUP": 3,
+        "SKY": 3,
+        "BP": 3,
+        "ZK": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "TRUMP": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Official Trump ($TRUMP) is trending on CoinGecko"
+        ]
+      },
+      "ZEC": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Zcash ($ZEC) is trending on CoinGecko"
+        ]
+      },
+      "BTW": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Bitway ($BTW) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "BETA",
+          "ALPHA"
         ]
       },
       {

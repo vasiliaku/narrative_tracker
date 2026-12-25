@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-11-17T05:34:20.151597",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "KAS": 6,
-      "BP": 6,
-      "LIT": 6,
-      "HYPE": 6,
-      "VVV": 6,
-      "ZEC": 6,
-      "PENGU": 6,
-      "BLESS": 6,
-      "EVAA": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "BTC": 3,
-        "KAS": 3,
-        "BP": 3,
-        "LIT": 3,
-        "SOL": 3,
-        "HYPE": 3,
-        "VVV": 3,
-        "ZEC": 3,
-        "NEAR": 3,
-        "XRP": 3,
-        "ETH": 3,
-        "PENGU": 3,
-        "LINK": 3,
-        "BLESS": 3,
-        "EVAA": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "KAS": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Kaspa ($KAS) is trending on CoinGecko"
-        ]
-      },
-      "BP": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Backpack ($BP) is trending on CoinGecko"
-        ]
-      },
-      "LIT": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Lighter ($LIT) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "BETA",
-          "ALPHA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-17T15:04:25.812631",
     "tickers": {
       "ALPHA": 3,
@@ -11423,6 +11317,122 @@
         ],
         "sample_posts": [
           "Backpack ($BP) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T03:44:57.467827",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "ZEC": 10,
+      "STRK": 6,
+      "VVV": 6,
+      "RAY": 6,
+      "WLFI": 6,
+      "PI": 6,
+      "GALA": 6,
+      "TAO": 6,
+      "PEARL": 6,
+      "ONDO": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "BTC": 3,
+        "ZEC": 5,
+        "STRK": 3,
+        "VVV": 3,
+        "RAY": 3,
+        "NEAR": 3,
+        "WLFI": 3,
+        "PI": 3,
+        "GALA": 3,
+        "TAO": 3,
+        "PEARL": 3,
+        "ONDO": 3,
+        "SOL": 3,
+        "ETH": 3,
+        "XRP": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "ZEC": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Zcash ($ZEC) is trending on CoinGecko"
+        ]
+      },
+      "STRK": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Starknet ($STRK) is trending on CoinGecko"
+        ]
+      },
+      "VVV": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Venice Token ($VVV) is trending on CoinGecko"
+        ]
+      },
+      "RAY": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Raydium ($RAY) is trending on CoinGecko"
         ]
       }
     },

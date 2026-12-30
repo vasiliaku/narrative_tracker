@@ -1,123 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22T22:55:46.251810",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "WSTAR": 6,
-      "TRUMP": 6,
-      "POPO": 6,
-      "CC": 6,
-      "PEARL": 6,
-      "PENGU": 6,
-      "DRV": 6,
-      "LIT": 6,
-      "BSV": 6,
-      "AERO": 6,
-      "VVV": 6,
-      "KAS": 6
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "WSTAR": 3,
-        "TRUMP": 3,
-        "POPO": 3,
-        "CC": 3,
-        "BTC": 3,
-        "PEARL": 3,
-        "PENGU": 3,
-        "DRV": 3,
-        "LIT": 3,
-        "BSV": 3,
-        "AERO": 3,
-        "VVV": 3,
-        "KAS": 3,
-        "INJ": 3,
-        "DOT": 3
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "WSTAR": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Wanted Star ($WSTAR) is trending on CoinGecko"
-        ]
-      },
-      "TRUMP": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Official Trump ($TRUMP) is trending on CoinGecko"
-        ]
-      },
-      "POPO": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Popo The Turtle ($POPO) is trending on CoinGecko"
-        ]
-      },
-      "CC": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Canton ($CC) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-23T04:33:19.983232",
     "tickers": {
       "ALPHA": 3,
@@ -11384,6 +11266,134 @@
         "tickers": [
           "BETA",
           "ALPHA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T02:22:42.220346",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "MAGMA": 6,
+      "STRK": 6,
+      "HYPE": 6,
+      "ANTS": 6,
+      "TAO": 6,
+      "SKYAI": 6,
+      "ZEC": 6,
+      "PUMP": 6,
+      "SUI": 6,
+      "HOME": 6,
+      "VVV": 6,
+      "SPX": 6,
+      "PEPE": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "MAGMA": 3,
+        "STRK": 3,
+        "HYPE": 3,
+        "ANTS": 3,
+        "TAO": 3,
+        "BTC": 3,
+        "SKYAI": 3,
+        "ZEC": 3,
+        "PUMP": 3,
+        "SUI": 3,
+        "HOME": 3,
+        "VVV": 3,
+        "SPX": 3,
+        "PEPE": 3,
+        "SOL": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "MAGMA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Magma Finance ($MAGMA) is trending on CoinGecko"
+        ]
+      },
+      "STRK": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Starknet ($STRK) is trending on CoinGecko"
+        ]
+      },
+      "HYPE": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Hyperliquid ($HYPE) is trending on CoinGecko"
+        ]
+      },
+      "ANTS": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "AntSeed ($ANTS) is trending on CoinGecko"
+        ]
+      },
+      "TAO": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Bittensor ($TAO) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "ALPHA",
+          "BETA"
         ]
       },
       {

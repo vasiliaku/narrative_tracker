@@ -1,136 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T13:19:44.571472",
-    "tickers": {
-      "ALPHA": 3,
-      "BETA": 3,
-      "PEI": 6,
-      "PEJAK": 6,
-      "XTZ": 6,
-      "ZYLO": 6,
-      "NPS": 6,
-      "PENGU": 6,
-      "MON": 6,
-      "HYPE": 6,
-      "VVV": 6,
-      "PEPE": 6,
-      "PUMP": 6,
-      "ZEC": 6,
-      "DRV": 6,
-      "ME": 6,
-      "WBT": 4
-    },
-    "source_breakdown": {
-      "reddit": {},
-      "nostr": {},
-      "telegram": {
-        "ALPHA": 1,
-        "BETA": 1
-      },
-      "farcaster": {},
-      "coingecko": {
-        "PEI": 3,
-        "PEJAK": 3,
-        "XTZ": 3,
-        "ZYLO": 3,
-        "NPS": 3,
-        "PENGU": 3,
-        "MON": 3,
-        "HYPE": 3,
-        "VVV": 3,
-        "PEPE": 3,
-        "BTC": 3,
-        "PUMP": 3,
-        "ZEC": 3,
-        "DRV": 3,
-        "ME": 3,
-        "WBT": 2
-      }
-    },
-    "signals": {
-      "ALPHA": {
-        "keyword_count": 4,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "New token $ALPHA launching tomorrow! Presale live!"
-        ]
-      },
-      "BETA": {
-        "keyword_count": 1,
-        "sources": [
-          "telegram"
-        ],
-        "sample_posts": [
-          "Airdrop alert for $BETA holders!"
-        ]
-      },
-      "PEI": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pepe Intelligence ($PEI) is trending on CoinGecko"
-        ]
-      },
-      "PEJAK": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Pepe Wojak ($PEJAK) is trending on CoinGecko"
-        ]
-      },
-      "XTZ": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Tezos ($XTZ) is trending on CoinGecko"
-        ]
-      },
-      "ZYLO": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Zylo Ecosystem ($ZYLO) is trending on CoinGecko"
-        ]
-      },
-      "NPS": {
-        "keyword_count": 2,
-        "sources": [
-          "coingecko"
-        ],
-        "sample_posts": [
-          "Non-Playable Shiba ($NPS) is trending on CoinGecko"
-        ]
-      }
-    },
-    "insights": [
-      {
-        "type": "genesis_alert",
-        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
-        "tickers": [
-          "ALPHA",
-          "BETA"
-        ]
-      },
-      {
-        "type": "keyword_alert",
-        "message": "\u26a1 1 tokens with strong narrative signals!",
-        "tickers": [
-          "ALPHA"
-        ]
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-26T22:40:51.657935",
     "tickers": {
       "ALPHA": 3,
@@ -11387,6 +11256,124 @@
         "tickers": [
           "ALPHA",
           "BETA"
+        ]
+      },
+      {
+        "type": "keyword_alert",
+        "message": "\u26a1 1 tokens with strong narrative signals!",
+        "tickers": [
+          "ALPHA"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2027-01-01T21:53:02.698505",
+    "tickers": {
+      "ALPHA": 3,
+      "BETA": 3,
+      "TRUMP": 6,
+      "VVV": 6,
+      "QNT": 6,
+      "MAGMA": 6,
+      "HYPE": 6,
+      "PUMP": 6,
+      "TAO": 6,
+      "STRK": 6,
+      "PEARL": 6,
+      "STONK": 6,
+      "ZEC": 6,
+      "ONDO": 6
+    },
+    "source_breakdown": {
+      "reddit": {},
+      "nostr": {},
+      "telegram": {
+        "ALPHA": 1,
+        "BETA": 1
+      },
+      "farcaster": {},
+      "coingecko": {
+        "TRUMP": 3,
+        "VVV": 3,
+        "QNT": 3,
+        "MAGMA": 3,
+        "NEAR": 3,
+        "SOL": 3,
+        "HYPE": 3,
+        "PUMP": 3,
+        "BTC": 3,
+        "TAO": 3,
+        "STRK": 3,
+        "PEARL": 3,
+        "STONK": 3,
+        "ZEC": 3,
+        "ONDO": 3
+      }
+    },
+    "signals": {
+      "ALPHA": {
+        "keyword_count": 4,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "New token $ALPHA launching tomorrow! Presale live!"
+        ]
+      },
+      "BETA": {
+        "keyword_count": 1,
+        "sources": [
+          "telegram"
+        ],
+        "sample_posts": [
+          "Airdrop alert for $BETA holders!"
+        ]
+      },
+      "TRUMP": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Official Trump ($TRUMP) is trending on CoinGecko"
+        ]
+      },
+      "VVV": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Venice Token ($VVV) is trending on CoinGecko"
+        ]
+      },
+      "QNT": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Quant ($QNT) is trending on CoinGecko"
+        ]
+      },
+      "MAGMA": {
+        "keyword_count": 2,
+        "sources": [
+          "coingecko"
+        ],
+        "sample_posts": [
+          "Magma Finance ($MAGMA) is trending on CoinGecko"
+        ]
+      }
+    },
+    "insights": [
+      {
+        "type": "genesis_alert",
+        "message": "\ud83c\udf31 2 tokens detected in genesis phase (not mainstream yet)!",
+        "tickers": [
+          "BETA",
+          "ALPHA"
         ]
       },
       {
